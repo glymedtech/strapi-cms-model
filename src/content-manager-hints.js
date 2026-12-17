@@ -147,6 +147,22 @@ const HINTS = {
       placeholder: 'Get a Glycolic Facial Cleanser',
     },
   },
+  'api::faq-page.faq-page': {
+    banner: {
+      description: 'Hero image at the top of /faq. Pick the same banner the Resource Page uses.',
+    },
+    title: {
+      description: 'Heading shown below the hero. It is the only H1 on the page.',
+      placeholder: 'FREQUENTLY ASKED QUESTIONS',
+    },
+    metaTag: {
+      description: 'Browser tab title and the description shown in search results for /faq.',
+    },
+    faqs: {
+      description:
+        'Every question and answer, in display order. Drag to reorder. Answers are plain text. Do not write "REGEN"; the program is "GlyMed+ Rewards". Do not add the same question twice.',
+    },
+  },
 };
 
 async function applyContentManagerHints(strapi) {

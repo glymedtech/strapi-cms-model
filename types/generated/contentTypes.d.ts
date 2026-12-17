@@ -1562,6 +1562,60 @@ export interface ApiEventLocationEventLocation
   };
 }
 
+export interface ApiFaqPageFaqPage extends Struct.SingleTypeSchema {
+  collectionName: 'faq_pages';
+  info: {
+    displayName: 'FAQ Page';
+    pluralName: 'faq-pages';
+    singularName: 'faq-page';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  pluginOptions: {
+    i18n: {
+      localized: true;
+    };
+  };
+  attributes: {
+    banner: Schema.Attribute.Relation<'oneToOne', 'api::banner.banner'>;
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    faqs: Schema.Attribute.Component<'shared.faq', true> &
+      Schema.Attribute.Required &
+      Schema.Attribute.SetPluginOptions<{
+        i18n: {
+          localized: true;
+        };
+      }>;
+    locale: Schema.Attribute.String;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::faq-page.faq-page'
+    >;
+    metaTag: Schema.Attribute.Component<'shared.meta-tag', false> &
+      Schema.Attribute.Required &
+      Schema.Attribute.SetPluginOptions<{
+        i18n: {
+          localized: true;
+        };
+      }>;
+    publishedAt: Schema.Attribute.DateTime;
+    title: Schema.Attribute.String &
+      Schema.Attribute.Required &
+      Schema.Attribute.SetPluginOptions<{
+        i18n: {
+          localized: true;
+        };
+      }> &
+      Schema.Attribute.DefaultTo<'FREQUENTLY ASKED QUESTIONS'>;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
 export interface ApiFeaturePageFeaturePage extends Struct.CollectionTypeSchema {
   collectionName: 'feature_pages';
   info: {
@@ -3318,6 +3372,7 @@ declare module '@strapi/strapi' {
       'api::education-sample.education-sample': ApiEducationSampleEducationSample;
       'api::education-topic.education-topic': ApiEducationTopicEducationTopic;
       'api::event-location.event-location': ApiEventLocationEventLocation;
+      'api::faq-page.faq-page': ApiFaqPageFaqPage;
       'api::feature-page.feature-page': ApiFeaturePageFeaturePage;
       'api::featured-product.featured-product': ApiFeaturedProductFeaturedProduct;
       'api::home-page.home-page': ApiHomePageHomePage;

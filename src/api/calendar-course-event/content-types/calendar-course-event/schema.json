@@ -16,6 +16,11 @@
       "required": true,
       "default": true
     },
+    "featured": {
+      "type": "boolean",
+      "required": false,
+      "default": false
+    },
     "title": {
       "type": "component",
       "component": "shared.text-with-color",

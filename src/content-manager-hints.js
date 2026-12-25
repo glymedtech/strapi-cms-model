@@ -147,6 +147,12 @@ const HINTS = {
       placeholder: 'Get a Glycolic Facial Cleanser',
     },
   },
+  'api::calendar-course-event.calendar-course-event': {
+    featured: {
+      description:
+        'Pin this class first on its calendar tab, ahead of earlier-dated classes. Uncheck to return it to date order.',
+    },
+  },
 };
 
 async function applyContentManagerHints(strapi) {

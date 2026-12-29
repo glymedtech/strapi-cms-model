@@ -171,6 +171,7 @@ const HINTS = {
   },
 };
 
+/** @param {import('@strapi/strapi').Core.Strapi} strapi */
 async function applyContentManagerHints(strapi) {
   const contentTypes = strapi.plugin('content-manager').service('content-types');
 

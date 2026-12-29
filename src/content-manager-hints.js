@@ -163,6 +163,12 @@ const HINTS = {
         'Every question and answer, in display order. Drag to reorder. Answers are plain text. Do not write "REGEN"; the program is "GlyMed+ Rewards". Do not add the same question twice.',
     },
   },
+  'api::calendar-course-event.calendar-course-event': {
+    featured: {
+      description:
+        'Pin this class first on its calendar tab, ahead of earlier-dated classes. Uncheck to return it to date order.',
+    },
+  },
 };
 
 async function applyContentManagerHints(strapi) {

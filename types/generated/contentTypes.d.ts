@@ -747,6 +747,7 @@ export interface ApiCalendarCourseEventCalendarCourseEvent
     eventStartDate: Schema.Attribute.DateTime & Schema.Attribute.Required;
     eventTimeZone: Schema.Attribute.String;
     externalRegistrationURL: Schema.Attribute.String;
+    featured: Schema.Attribute.Boolean & Schema.Attribute.DefaultTo<false>;
     featuredProductsSkuList: Schema.Attribute.Component<'shared.list', true>;
     hasExternalRegistration: Schema.Attribute.Boolean &
       Schema.Attribute.Required &

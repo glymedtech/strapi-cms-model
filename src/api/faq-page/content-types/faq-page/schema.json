@@ -48,7 +48,7 @@
           "localized": true
         }
       },
-      "component": "shared.faq",
+      "component": "shared.rich-text-faq",
       "repeatable": true,
       "required": true
     }

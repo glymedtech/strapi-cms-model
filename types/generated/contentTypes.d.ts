@@ -1583,7 +1583,7 @@ export interface ApiFaqPageFaqPage extends Struct.SingleTypeSchema {
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
-    faqs: Schema.Attribute.Component<'shared.faq', true> &
+    faqs: Schema.Attribute.Component<'shared.rich-text-faq', true> &
       Schema.Attribute.Required &
       Schema.Attribute.SetPluginOptions<{
         i18n: {

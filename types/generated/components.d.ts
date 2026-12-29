@@ -226,6 +226,19 @@ export interface SharedProvenResult extends Struct.ComponentSchema {
   };
 }
 
+export interface SharedRichTextFaq extends Struct.ComponentSchema {
+  collectionName: 'components_shared_rich_text_faqs';
+  info: {
+    description: 'A question with a rich-text answer (bold, links, bullet lists).';
+    displayName: 'Rich Text FAQ';
+    icon: 'bulletList';
+  };
+  attributes: {
+    answer: Schema.Attribute.Blocks & Schema.Attribute.Required;
+    question: Schema.Attribute.String & Schema.Attribute.Required;
+  };
+}
+
 export interface SharedTestimonial extends Struct.ComponentSchema {
   collectionName: 'components_shared_testimonials';
   info: {
@@ -292,6 +305,7 @@ declare module '@strapi/strapi' {
       'shared.meta-tag': SharedMetaTag;
       'shared.product-card': SharedProductCard;
       'shared.proven-result': SharedProvenResult;
+      'shared.rich-text-faq': SharedRichTextFaq;
       'shared.testimonial': SharedTestimonial;
       'shared.text-with-color': SharedTextWithColor;
       'shared.why-choose-gly-med-plus': SharedWhyChooseGlyMedPlus;

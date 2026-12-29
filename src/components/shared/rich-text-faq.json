@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_shared_rich_text_faqs",
+  "info": {
+    "displayName": "Rich Text FAQ",
+    "icon": "bulletList",
+    "description": "A question with a rich-text answer (bold, links, bullet lists)."
+  },
+  "options": {},
+  "attributes": {
+    "question": {
+      "type": "string",
+      "required": true
+    },
+    "answer": {
+      "type": "blocks",
+      "required": true
+    }
+  },
+  "config": {}
+}

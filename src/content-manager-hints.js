@@ -160,7 +160,7 @@ const HINTS = {
     },
     faqs: {
       description:
-        'Every question and answer, in display order. Drag to reorder. Answers are plain text. Do not write "REGEN"; the program is "GlyMed+ Rewards". Do not add the same question twice.',
+        'Every question and answer, in display order. Drag to reorder. Answers are rich text: use bold for button and menu names, links for URLs and emails, and bullet lists for steps. Do not write "REGEN"; the program is "GlyMed+ Rewards". Do not add the same question twice.',
     },
   },
   'api::calendar-course-event.calendar-course-event': {
